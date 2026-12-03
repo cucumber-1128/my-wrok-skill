@@ -14,6 +14,7 @@
 | 构建、部署，核对线上跑的是哪次构建 | [jenkins-deploy](delivery-skills/jenkins-deploy/SKILL.md) 核对实例、任务、分支、构建结果与部署状态 |
 | 评论、转测、补处理人或填工时 | [tapd-wrapup](delivery-skills/tapd-wrapup/SKILL.md) 按实际证据回写；工时挂任务，不挂需求或缺陷 |
 | 真机验收、写交接、按项目规范审 SQL、查联调群消息 | [selftest](support-skills/selftest/SKILL.md) 起环境造数据逐条验；[browser-routing](support-skills/browser-routing/SKILL.md) 选浏览器及登录方式；[handoff-doc](support-skills/handoff-doc/SKILL.md) 写给接手人；[sql-rule](support-skills/sql-rule/SKILL.md) 用于采用该约定的项目；[wxwork-read](support-skills/wxwork-read/SKILL.md) 从本机企业微信查群消息和文档 |
+| 电脑卡、内存被忘关的开发服务吃掉 | [dev-service-cleanup](support-skills/dev-service-cleanup/SKILL.md) 扫描并清理 dev server、watch、守护进程和闲置会话 |
 
 **先读项目规则，再选流程。** 有适用的项目工作流就接续现有阶段；没有才用全局需求或缺陷闭环。涉及迭代时，分支归属由 QE 根据原单判定，建分支和 MR 只走 QE；需要写入的平台操作，先看本次预览再确认。
 
