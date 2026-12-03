@@ -1,0 +1,7 @@
+{
+    "wxwork_db_dir": "",
+    "wxwork_keys_file": "data/wxwork_keys.json",
+    "wxwork_decrypted_dir": "data",
+    "wxwork_export_dir": "export",
+    "wxwork_process": "WXWork.exe"
+}
